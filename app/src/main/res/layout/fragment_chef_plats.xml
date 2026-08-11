@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:clipToPadding="false"
-        android:paddingBottom="16dp" />
+        android:paddingBottom="100dp" />
 
     <TextView
         android:id="@+id/tv_chef_dishes_empty"
